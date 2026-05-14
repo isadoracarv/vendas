@@ -1,0 +1,81 @@
+.container{
+    width: 550px;
+    height: 900px;
+    background-color: rgb(255, 214, 250);
+    margin: auto;
+    padding: 12px;
+}
+
+
+.pag{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    flex-direction: column;
+    padding: 12px 50px;
+    align-items: center;
+    background-color: rgb(255, 168, 222);
+    width: 400px;
+    height: 480px;
+    padding: 15px 15px;
+}
+
+.pag h3{
+    color: rgb(129, 76, 116);
+    font-family: 'Courier New', Courier, monospace;
+}
+.pag h4{
+    color: rgb(139, 60, 113);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.pag p{
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button{
+    width: 125px;
+    height: 125px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: rgb(255, 176, 244);
+    border: none;
+}
+.btn{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+.btn:hover{
+    background-color: rgb(253, 156, 229);
+}
+.btn2{
+    background-color: rgb(158, 248, 23);
+    color: gb(96, 143, 26);
+    width: 450px;
+    height: 50px;
+    border-radius: 20px;
+    margin: 50px;
+    padding: 10px;
+}
+.btn2:hover{
+    background-color: rgb(2, 204, 2);
+} 
+section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10px;
+    background-color: rgb(235, 127, 190);
+    width: 500px;
+    height: 100px;
+    margin: auto;
+}
+.linha{
+    width: auto;
+    color: rgb(255, 255, 255);
+    height: 30px;
+}
+
+
